@@ -1,5 +1,8 @@
-# Phishing-Investigation-Playbook
+## Phishing-Investigation-Playbook
  Phishing Email Investigation Playbook
+ 
+## 📌 SOC Portfolio Project
+This playbook was created as part of my SOC Analyst training.
 
 ## 📌 Purpose
 This playbook guides SOC analysts in investigating phishing emails, malicious links, and attachments.
